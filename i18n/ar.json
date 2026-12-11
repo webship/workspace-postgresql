@@ -1,0 +1,10 @@
+{
+  "Adminer": "Adminer",
+  "PostgreSQL": "PostgreSQL",
+  "The DATABASE menu of a project whose database is PostgreSQL: psql, tables and sizes, export and import, Adminer": "قائمة DATABASE لمشروع قاعدة بياناته PostgreSQL: psql، والجداول وأحجامها، والتصدير والاستيراد، وAdminer",
+  "Web admin": "إدارة الويب",
+  "What the DATABASE menu offers to open a PostgreSQL database in a browser. On DDEV it is the official add-on ddev/ddev-adminer, added to a project the first time it is asked for, and the project restarted. pgAdmin has no official DDEV add-on yet; the other runtimes cannot add a web admin to a project yet.": "ما تعرضه قائمة DATABASE لفتح قاعدة بيانات PostgreSQL في المتصفح. على DDEV هي الإضافة الرسمية ddev/ddev-adminer، تُضاف إلى المشروع أول مرة تُطلب فيها، ويُعاد تشغيل المشروع. لا توجد لـ pgAdmin إضافة DDEV رسمية بعد؛ ولا تستطيع بيئات التشغيل الأخرى إضافة إدارة عبر الويب إلى المشروع بعد.",
+  "None": "لا شيء",
+  "Exports kept per project": "عدد عمليات التصدير المحفوظة لكل مشروع",
+  "How many exports of one project the backups folder keeps. When a new one is made the oldest go, the exports made before an import among them; never the dump an import is reading. 0 keeps every one.": "كم عملية تصدير لمشروع واحد يحتفظ بها مجلد النسخ الاحتياطية. عند إنشاء تصدير جديد تُحذف الأقدم، ومنها عمليات التصدير التي أُجريت قبل استيراد؛ ولا يُحذف أبدًا التفريغ الذي يقرؤه استيراد جارٍ. القيمة 0 تحتفظ بها كلها."
+}
