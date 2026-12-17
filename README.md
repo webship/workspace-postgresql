@@ -1,5 +1,9 @@
 # @webship.co/workspace-postgresql
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-postgresql) · [GitHub](https://github.com/webship/workspace-postgresql) · [Issues](https://github.com/webship/workspace-postgresql/issues) · [Releases](https://github.com/webship/workspace-postgresql/releases) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/postgresql) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
+<!-- links:end -->
+
 PostgreSQL for the [Webship Workspace](https://github.com/webship/workspace), the container-based development
 workspace (DDEV by default): the **DATABASE** menu on every project row whose database is PostgreSQL, and its tool,
 `cmd-tools-postgresql.sh`, on DDEV and on a compose file of the project's own. An engine of
@@ -9,14 +13,16 @@ A project's database is PostgreSQL when its DDEV config says so (`ddev config --
 Workspace's Strapi and Payload builders make one), or when a compose file it carries runs PostgreSQL (`postgres`,
 PostGIS, pgvector, TimescaleDB, Bitnami's PostgreSQL).
 
-## Use it
+## Install
 
 ```bash
 cd ~/workspace
-bash core/scripts/plugins.sh --require github:webship/workspace-postgresql
+bash core/scripts/plugins.sh --require @webship.co/workspace-postgresql
 bash core/scripts/plugins.sh --activate postgresql --with-needs
 bash core/scripts/plugins.sh --install postgresql
 ```
+
+Or the same steps with the core's command line, from the workspace: `webship-workspace plugin require postgresql --with-needs`, then `plugin activate`, `plugin install` (and `plugin configure`) with the same name.
 
 The install places `cmd-tools-postgresql.sh` into every sites folder (dev, test, demos, sandboxes, projects, …), its
 bash functions and arguments under `core/scripts/plugins/postgresql/`, its settings file, its AI items and its
